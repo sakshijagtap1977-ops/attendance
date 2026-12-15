@@ -27,3 +27,17 @@ desktop.ini
 .pytest_cache/
 .coverage
 htmlcov/
+# Database
+attendance.db
+
+# Face recognition data
+uploads/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
